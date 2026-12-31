@@ -7,6 +7,8 @@ share capital and data quality checks.
 Built for the FileSure internship assignment. **The company and every figure in
 the data are made up**, as stated in the source file.
 
+**LIVE DEMO**: https://tarangini-company-intelligence-pied.vercel.app/ 
+
 ![Overview page](docs/overview.png)
 
 ## Features
